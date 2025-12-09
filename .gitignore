@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# YOLO / Ultralytics
+*.pt
+*.pth
+runs/
+wandb/
+*.onnx
+*.engine
+*.trt
+
+# Dataset (usually large files)
+# Football-Player-Dataset/
+# Uncomment above line if you don't want to track the dataset
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Test images (optional - uncomment if you don't want to track test images)
+# test.jpg
+# *.jpg
+# *.png
+# *.jpeg
+
+# Training results
+results/
+output/
+
